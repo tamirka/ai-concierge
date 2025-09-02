@@ -1,0 +1,7 @@
+{
+  "name": "AI Concierge System",
+  "description": "An AI concierge system that allows users to interact via voice and text to handle bookings, get directions, and receive recommendations. Features a proactive AI Agent Mode and multilingual support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
